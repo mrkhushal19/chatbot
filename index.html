@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Support Chatbot | Organization Assist</title>
+    <meta name="description" content="Advanced AI-powered Administrative Support Chatbot to efficiently resolve, guide, and escalate administrative issues.">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-elements">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="app-container">
+        <!-- Chat Interface -->
+        <section class="chat-container">
+            <!-- Header -->
+            <header class="chat-header">
+                <div class="header-info">
+                    <div class="avatar-container">
+                        <img src="https://api.dicebear.com/7.x/bottts/svg?seed=AdminBot&backgroundColor=6366f1" alt="AI Avatar" class="avatar">
+                        <div class="status-indicator online"></div>
+                    </div>
+                    <div class="header-text">
+                        <h1>AdminAssist AI</h1>
+                        <p>Institutional Support Agent</p>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <button class="icon-btn" aria-label="Settings" title="Settings"><i class="fas fa-cog"></i></button>
+                    <button class="icon-btn" aria-label="Close" title="Close"><i class="fas fa-times"></i></button>
+                </div>
+            </header>
+
+            <!-- Chat Area -->
+            <div class="chat-area" id="chat-messages">
+                <!-- Welcome Message -->
+                <div class="message bot-message fade-in">
+                    <div class="message-avatar">
+                        <img src="https://api.dicebear.com/7.x/bottts/svg?seed=AdminBot&backgroundColor=6366f1" alt="AI">
+                    </div>
+                    <div class="message-content">
+                        <p>Hello! 👋 I am <strong>AdminAssist AI</strong>, your institutional support agent.</p>
+                        <p>I can help you with:</p>
+                        <ul class="chips-list">
+                            <li class="chip" onclick="handleChipClick('My result is not showing')">Exam Results</li>
+                            <li class="chip" onclick="handleChipClick('Fee refund process')">Fee Payments</li>
+                            <li class="chip" onclick="handleChipClick('Need a new ID card')">ID Cards</li>
+                            <li class="chip" onclick="handleChipClick('Hostel room change')">Hostel Issues</li>
+                        </ul>
+                        <p class="small-text">How can I assist you today?</p>
+                    </div>
+                    <div class="message-timestamp">Just now</div>
+                </div>
+            </div>
+
+            <!-- Typing Indicator (Hidden by default) -->
+            <div class="typing-indicator-container" id="typing-indicator">
+                <div class="message bot-message">
+                    <div class="message-avatar">
+                        <img src="https://api.dicebear.com/7.x/bottts/svg?seed=AdminBot&backgroundColor=6366f1" alt="AI">
+                    </div>
+                    <div class="typing-indicator">
+                        <span></span><span></span><span></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Input Area -->
+            <footer class="chat-footer">
+                <form id="chat-form" class="input-container">
+                    <button type="button" class="icon-btn attach-btn" aria-label="Attach Document" title="Attach Document">
+                        <i class="fas fa-paperclip"></i>
+                    </button>
+                    <input type="text" id="user-input" placeholder="Type your issue here..." autocomplete="off" required>
+                    <button type="submit" class="send-btn" id="send-btn" aria-label="Send Message">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+                <div class="footer-note">Powered by Advanced AI | Institution Secure Portal</div>
+            </footer>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
